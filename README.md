@@ -47,14 +47,11 @@ analysis with two requirements (`prepare_data.py`, `prepare_targets`):
 prepare_data.py          raw traces -> KTBench sequences, 4 targets, 5 folds, Q-matrices, behaviour arrays
 n_runs.py                trains and evaluates the 7 models for one input configuration
 run_all.sh               full pipeline on one machine (8 configurations + plots + comparison)
-slurm/                   same pipeline on a SLURM cluster (1 GPU job per configuration)
 models/                  RNN/LSTM, DKT+, DKVMN, SAKT, KQN, FCN
 load_data/               sequence reader and PyTorch data loaders
 evaluations/             loss with padding mask, training loop, metrics (AUC, BCE, Brier, ECE)
 baselines/
   item_difficulty.py     item-difficulty baseline, scored through the same evaluation code as the models
-analysis/
-  paper_results.py       Table 2, the statistics of Section 5 and Figure 1, from the result summaries
 plot_history.py          train/validation curves per epoch (needs --history)
 plot_calibration.py      reliability diagrams and metric panels
 ```
